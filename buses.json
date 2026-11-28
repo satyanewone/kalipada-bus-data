@@ -4,11 +4,11 @@
     "start_date": "2026-05-10",
     "announcement": "",
     "latest_version": "1.0",
-    "update_url": "Test"
+    "update_url": ""
   },
   "app_info": {
     "footer_text": "Designed by Satya Dash",
-    "notice_text": "",
+    "notice_text": "Test Msg",
     "contact_label": "",
     "contact_url": ""
   },
