@@ -57,7 +57,7 @@
       "name": "SHIVA SHAKTI",
       "phone": "+917852962367",
       "whatsapp": "",
-      "active": false,
+      "active": true,
       "even": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"],
       "odd": ["Ratai ➔ Brahmapur", "7:05 PM "]
     }
