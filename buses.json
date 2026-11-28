@@ -1,0 +1,38 @@
+[
+  {
+    "name": "MAA ANNAPURNA",
+    "phone": "+919876543210",
+    "even": ["Kalipada ➔ Bhubaneswar", "7:10 PM"],
+    "odd": ["Bhubaneswar ➔ Kalipada", "7:50 PM"]
+  },
+  {
+    "name": "SRIKUNJ",
+    "phone": "+919876543211",
+    "even": ["Bhubaneswar ➔ Kalipada", "7:50 PM"],
+    "odd": ["Kalipada ➔ Bhubaneswar", "7:10 PM"]
+  },
+  {
+    "name": "NANDIGHOSHA",
+    "phone": "+91977121771",
+    "even": ["Bhubaneswar ➔ Kalipada", "7:00 PM"],
+    "odd": ["Ratai ➔ Bhubaneswar", "7:00 PM"]
+  },
+  {
+    "name": "BANKA BIHARI",
+    "phone": "+917655942002",
+    "even": ["Ratai ➔ Brahmapur", "7:00 PM"],
+    "odd": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"]
+  },
+  {
+    "name": "SAHU",
+    "phone": "+917077996395",
+    "even": ["Ratai ➔ Brahmapur", "8:00 PM"],
+    "odd": ["Brahmapur ➔ Ratai", "9:45 PM (Barmunda)"]
+  },
+  {
+    "name": "SHIVA SHAKTI",
+    "phone": "+917852962367",
+    "even": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"],
+    "odd": ["Ratai ➔ Brahmapur", "7:05 PM (Barmunda)"]
+  }
+]
