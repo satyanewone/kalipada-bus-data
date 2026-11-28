@@ -8,7 +8,7 @@
   },
   "app_info": {
     "footer_text": "Designed by Satya Dash",
-    "notice_text": "Test Msg",
+    "notice_text": "",
     "contact_label": "",
     "contact_url": ""
   },
@@ -57,7 +57,7 @@
       "name": "SHIVA SHAKTI",
       "phone": "+917852962367",
       "whatsapp": "",
-      "active": true,
+      "active": false,
       "even": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"],
       "odd": ["Ratai ➔ Brahmapur", "7:05 PM "]
     }
