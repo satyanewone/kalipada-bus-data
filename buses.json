@@ -1,38 +1,65 @@
-[
-  {
-    "name": "MAA ANNAPURNA",
-    "phone": "+919937698311",
-    "even": ["Kalipada ➔ Bhubaneswar", "7:10 PM"],
-    "odd": ["Bhubaneswar ➔ Kalipada", "7:50 PM"]
+{
+  "config": {
+    "app_title": "Kalipada & Ratai ⇄ BBSR Bus Timing",
+    "start_date": "2026-05-10",
+    "announcement": "",
+    "latest_version": "1.0",
+    "update_url": ""
   },
-  {
-    "name": "SRIKUNJ",
-    "phone": "+91873184502",
-    "even": ["Bhubaneswar ➔ Kalipada", "7:50 PM"],
-    "odd": ["Kalipada ➔ Bhubaneswar", "7:10 PM"]
+  "app_info": {
+    "footer_text": "Designed by Satya Dash",
+    "notice_text": "",
+    "contact_label": "",
+    "contact_url": ""
   },
-  {
-    "name": "NANDIGHOSHA",
-    "phone": "+91977121771",
-    "even": ["Bhubaneswar ➔ Kalipada", "7:00 PM"],
-    "odd": ["Ratai ➔ Bhubaneswar", "7:00 PM"]
-  },
-  {
-    "name": "BANKA BIHARI",
-    "phone": "+917655942002",
-    "even": ["Ratai ➔ Brahmapur", "7:00 PM"],
-    "odd": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"]
-  },
-  {
-    "name": "SAHU",
-    "phone": "+917077996395",
-    "even": ["Ratai ➔ Brahmapur", "8:00 PM"],
-    "odd": ["Brahmapur ➔ Ratai", "9:45 PM (Barmunda)"]
-  },
-  {
-    "name": "SHIVA SHAKTI",
-    "phone": "+917852962367",
-    "even": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"],
-    "odd": ["Ratai ➔ Brahmapur", "7:05 PM (Barmunda)"]
-  }
-]
+  "buses": [
+    {
+      "name": "MAA ANNAPURNA",
+      "phone": "+919937698311",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Kalipada ➔ Bhubaneswar", "7:10 PM"],
+      "odd": ["Bhubaneswar ➔ Kalipada", "7:50 PM"]
+    },
+    {
+      "name": "SRIKUNJ",
+      "phone": "+918763184502",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Bhubaneswar ➔ Kalipada", "7:50 PM"],
+      "odd": ["Kalipada ➔ Bhubaneswar", "7:10 PM"]
+    },
+    {
+      "name": "NANDIGHOSHA",
+      "phone": "+919777121771",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Bhubaneswar ➔ Kalipada", "7:00 PM"],
+      "odd": ["Ratai ➔ Bhubaneswar", "7:00 PM"]
+    },
+    {
+      "name": "BANKA BIHARI",
+      "phone": "+917655942002",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Ratai ➔ Brahmapur", "7:00 PM"],
+      "odd": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"]
+    },
+    {
+      "name": "SAHU",
+      "phone": "+917077996395",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Ratai ➔ Brahmapur", "8:00 PM"],
+      "odd": ["Brahmapur ➔ Ratai", "9:45 PM (Barmunda)"]
+    },
+    {
+      "name": "SHIVA SHAKTI",
+      "phone": "+917852962367",
+      "whatsapp": "",
+      "active": true,
+      "even": ["Brahmapur ➔ Ratai", "9:20 PM (Barmunda)"],
+      "odd": ["Ratai ➔ Brahmapur", "7:05 PM (Barmunda)"]
+    }
+  ]
+}
